@@ -25,18 +25,20 @@ public class Home extends JFrame {
         heading.setFont(new Font("SansSerif",Font.BOLD,25));
         img.add(heading);
 
-        JButton add=new JButton("Add Employee");
+        JButton add = new JButton("Add Employee");
         add.setBounds(335,270,150,40);
         add.setForeground(Color.WHITE);
         add.setBackground(Color.black);
+
         add.addActionListener(new ActionListener() {
-      @Override
-      public void actionPerformed(ActionEvent e) {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                setVisible(false);
+                new AddEmployee();
+            }
+        });
 
-                                  }
-                              });
-
-                img.add(add);
+        img.add(add);
 
         JButton view=new JButton("View Employee");
         view.setBounds(565,270,150,40);
@@ -45,6 +47,8 @@ public class Home extends JFrame {
         view.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
+                setVisible(false);
+                new view_Employee();
 
             }
         });
@@ -58,6 +62,8 @@ public class Home extends JFrame {
         rem.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
+                setVisible(false);
+                new RemoveEmployee();
 
             }
         });
