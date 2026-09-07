@@ -22,4 +22,4 @@ A desktop-based Employee Management System developed using Java Swing, JDBC, and
 1. Clone the repository.
 2. Create the MySQL database.
 3. Update the database credentials in `conn.java`.
-4. Run `Login.java`.
+4. Run `splash.java`.
