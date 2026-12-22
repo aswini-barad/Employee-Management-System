@@ -1,25 +1,10 @@
 # Employee Management System
 
-A desktop-based Employee Management System developed using Java Swing, JDBC, and MySQL.
+## Project Overview
+A desktop-based application developed to manage employee records efficiently. It allows administrators to log in and perform CRUD operations (Create, Read, Update, Delete) on employee information using a Java Swing interface connected to a MySQL database through JDBC.
 
-## Features
-
-- Login
-- Add Employee
-- View Employee
-- Update Employee
-- Delete Employee
-
-## Technologies Used
-
+## Tech Stack
 - Java
 - Java Swing
 - JDBC
 - MySQL
-
-## How to Run
-
-1. Clone the repository.
-2. Create the MySQL database.
-3. Update the database credentials in `conn.java`.
-4. Run `splash.java`.
